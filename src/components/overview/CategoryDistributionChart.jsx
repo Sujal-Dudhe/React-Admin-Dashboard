@@ -23,8 +23,8 @@ const CategoryDistributionChart = () => {
         className="text-lg font-medium mb-4"
         >
             Category Distribution</h2>
-            <div className="h-80">
-                <ResponsiveContainer width="100%" height="100%">
+            <div className='h-80 w-full min-w-[300px]'>
+                <ResponsiveContainer width="100%" height="100%" minWidth={0}>
                     <PieChart>
                         <Pie 
                         data={CATEGORY_DATA}
